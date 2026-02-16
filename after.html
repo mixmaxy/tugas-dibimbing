@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="This is Accessible Login Form" />
+    <link rel="stylesheet" href="index.css" />
+    <title>Accessible Login Form</title>
+  </head>
+  <body>
+    <main>
+      <h1>Accessible Login Form</h1>
+
+      <section>
+        <form class="form-after" action="#" id="login-form">
+          <div class="form-group">
+            <label for="email">
+              Email Address <span class="required" aria-label="wajib">*</span>
+            </label>
+
+            <input
+              class="input-after"
+              type="email"
+              id="email"
+              name="email"
+              required
+              aria-describedby="email-error"
+              aria-required="true"
+            />
+            <div
+              id="email-error"
+              class="error-after"
+              role="alert"
+              aria-live="polite"
+            >
+              Email tidak valid
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="password">
+              Password <span class="required" aria-label="wajib">*</span>
+            </label>
+
+            <input
+              class="input-after"
+              type="password"
+              id="password"
+              name="password"
+              required
+              aria-describedby="email-error"
+              aria-required="true"
+            />
+            <div
+              id="password-error"
+              class="error-after"
+              role="alert"
+              aria-live="polite"
+            >
+              Password tidak boleh kosong
+            </div>
+          </div>
+
+          <button type="submit" class="button-after">Login</button>
+          <button type="reset" class="button-after">Reset</button>
+
+          <div class="success-message" role="status" aria-live="polite">
+            Login Berhasil!
+          </div>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

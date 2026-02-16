@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <title>Not Accessible Login Form</title>
+  </head>
+  <body>
+    <h1>Login Form (Not Accessible)</h1>
+
+    <form class="form-before" action="#">
+      <div>
+        Email Address
+        <input type="email" class="input-before" placeholder="masukkan email" />
+      </div>
+
+      <div>
+        Password
+        <input
+          type="password"
+          class="input-before"
+          placeholder="masukkan password"
+        />
+      </div>
+
+      <!-- disini saya tambahkan onclick untuk validasi tombol terklik -->
+      <div class="button-div" onclick="alert('Klik!')">Kirim</div>
+      <div class="error-before">Error!</div>
+    </form>
+  </body>
+</html>

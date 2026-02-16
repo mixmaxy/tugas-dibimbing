@@ -1,0 +1,154 @@
+/* NOT ACCESSIBLE LOGIN FORM */
+.form-before {
+  margin: 20px 0;
+}
+
+/* div sebagai button - SALAH */
+.button-div {
+  background: #666;
+  color: #999;
+  padding: 8px 15px; /* Touch target terlalu kecil */
+  display: inline-block;
+  cursor: pointer;
+  border-radius: 4px;
+  margin: 5px;
+}
+
+.button-div:hover {
+  background: #555;
+}
+
+/* input tanpa label yang proper */
+.input-before {
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  width: 300px;
+  margin: 10px 0;
+  outline: none;
+}
+
+/* error message tidak accessible */
+.error-before {
+  color: #f00; /* hanya pakai warna, tidak ada text */
+  font-size: 12px;
+  display: none;
+}
+
+/* ACCESSIBLE LOGIN FORM */
+.form-after {
+  margin: 20px 0;
+}
+
+/* label yang proper */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #2c3e50;
+  font-size: 1rem;
+}
+
+.form-group .required {
+  color: #e74c3c;
+  margin-left: 4px;
+}
+
+.input-after {
+  padding: 12px;
+  border: 2px solid #bdc3c7;
+  border-radius: 6px;
+  width: 300px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.input-after:focus {
+  /* focus state yang jelas */
+  border-color: #3498db;
+  outline: 3px solid rgba(52, 152, 219, 0.3);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px rgba(52, 152, 219, 0.1);
+}
+
+.input-after:invalid {
+  border-color: #e74c3c;
+}
+
+/* button dengan kontras yang baik */
+.button-after {
+  background: #2c3e50;
+  color: #ffffff;
+  padding: 14px 28px; /* touch target 44px+ */
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin: 5px;
+  min-height: 44px; /* WCAG minimum */
+  min-width: 44px;
+}
+
+.button-after:hover {
+  background: #34495e;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.button-after:focus {
+  /* Focus state yang sangat jelas */
+  outline: 3px solid #3498db;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px rgba(52, 152, 219, 0.2);
+}
+
+.button-after:active {
+  transform: translateY(0);
+}
+
+/* error message yang accessible */
+.error-after {
+  color: #e74c3c;
+  background: #fee;
+  border-left: 4px solid #e74c3c;
+  padding: 12px;
+  margin-top: 8px;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  display: none;
+}
+
+.error-after::before {
+  content: "⚠ ";
+  font-weight: bold;
+}
+
+.error-after.show {
+  display: block;
+}
+
+/* success message */
+.success-message {
+  color: #27ae60;
+  background: #efe;
+  border-left: 4px solid #27ae60;
+  padding: 12px;
+  margin-top: 12px;
+  border-radius: 4px;
+  display: none;
+}
+
+.success-message::before {
+  content: "✓ ";
+  font-weight: bold;
+}
+
+.success-message.show {
+  display: block;
+}
